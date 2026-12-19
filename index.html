@@ -22,11 +22,9 @@ body{margin:0;background:#f2f4f5;color:#393b3d;font-family:Arial,Helvetica,sans-
 h2{font-size:22px;font-weight:400;margin:8px 0 17px}
 .section{margin-bottom:35px}
 .games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.game{min-width:0}
-.thumb{aspect-ratio:1.45;background:linear-gradient(135deg,#d9e8ef,#a8c3d2);border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:38px}
-.game:nth-child(2) .thumb{background:linear-gradient(135deg,#d6c6a5,#a28a69)}
-.game:nth-child(3) .thumb{background:linear-gradient(135deg,#b9d8b7,#709b72)}
-.game:nth-child(4) .thumb{background:linear-gradient(135deg,#c7c4e6,#827db3)}
+.game{min-width:0;cursor:pointer}
+.thumb{aspect-ratio:1.45;overflow:hidden;background:#ddd;border-radius:3px}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .game p{font-size:14px;margin:8px 0 3px;font-weight:bold}
 .game small{font-size:12px;color:#777}
 .banner{background:white;border:1px solid #ddd;padding:18px;margin-bottom:25px}
@@ -58,14 +56,14 @@ footer{text-align:center;color:#999;font-size:12px;padding:30px}
 
 <div class="layout">
 <aside class="side">
- <a class="active" href="#">🏠 Home</a>
- <a href="#"> Profile</a>
- <a href="#"> Messages</a>
- <a href="#"> Friends</a>
- <a href="#"> Avatar</a>
- <a href="#"> Inventory</a>
- <a href="#"> Favorites</a>
- <a href="#"> Settings</a>
+ <a class="active" href="#">Home</a>
+ <a href="#">Profile</a>
+ <a href="#">Messages</a>
+ <a href="#">Friends</a>
+ <a href="#">Avatar</a>
+ <a href="#">Inventory</a>
+ <a href="#">Favorites</a>
+ <a href="#">Settings</a>
 </aside>
 
 <main class="content">
@@ -77,20 +75,44 @@ footer{text-align:center;color:#999;font-size:12px;padding:30px}
  <section class="section">
   <h2>Continue</h2>
   <div class="games">
-   <div class="game"><div class="thumb">🏙️</div><p>Brookhaven RP</p><small>Roleplay</small></div>
-   <div class="game"><div class="thumb">🏡</div><p>Adopt Me!</p><small>Roleplay</small></div>
-   <div class="game"><div class="thumb">🐶</div><p>Pet Simulator</p><small>Simulator</small></div>
-   <div class="game"><div class="thumb">⚔️</div><p>Arsenal</p><small>Shooter</small></div>
+   <div class="game">
+    <div class="thumb"><img src="https://www.roblox.com/asset-thumbnail/image?assetId=4924922222&width=768&height=432&format=png" alt="Brookhaven"></div>
+    <p>Brookhaven RP</p><small>Roleplay</small>
+   </div>
+   <div class="game">
+    <div class="thumb"><img src="https://www.roblox.com/asset-thumbnail/image?assetId=920587237&width=768&height=432&format=png" alt="Adopt Me"></div>
+    <p>Adopt Me!</p><small>Roleplay</small>
+   </div>
+   <div class="game">
+    <div class="thumb"><img src="https://www.roblox.com/asset-thumbnail/image?assetId=6284583030&width=768&height=432&format=png" alt="Pet Simulator"></div>
+    <p>Pet Simulator</p><small>Simulator</small>
+   </div>
+   <div class="game">
+    <div class="thumb"><img src="https://www.roblox.com/asset-thumbnail/image?assetId=11131159978&width=768&height=432&format=png" alt="Arsenal"></div>
+    <p>Arsenal</p><small>Action</small>
+   </div>
   </div>
  </section>
 
  <section class="section">
   <h2>Recommended For You</h2>
   <div class="games">
-   <div class="game"><div class="thumb">🚗</div><p>Vehicle Simulator</p><small>Adventure</small></div>
-   <div class="game"><div class="thumb">🧱</div><p>Tower of Hell</p><small>Obby</small></div>
-   <div class="game"><div class="thumb">🌳</div><p>MeepCity</p><small>Social</small></div>
-   <div class="game"><div class="thumb">🏰</div><p>Royale High</p><small>Roleplay</small></div>
+   <div class="game">
+    <div class="thumb"><img src="https://www.roblox.com/asset-thumbnail/image?assetId=171391948&width=768&height=432&format=png" alt="Vehicle Simulator"></div>
+    <p>Vehicle Simulator</p><small>Adventure</small>
+   </div>
+   <div class="game">
+    <div class="thumb"><img src="https://www.roblox.com/asset-thumbnail/image?assetId=1962086868&width=768&height=432&format=png" alt="Tower of Hell"></div>
+    <p>Tower of Hell</p><small>Obby</small>
+   </div>
+   <div class="game">
+    <div class="thumb"><img src="https://www.roblox.com/asset-thumbnail/image?assetId=370731277&width=768&height=432&format=png" alt="MeepCity"></div>
+    <p>MeepCity</p><small>Social</small>
+   </div>
+   <div class="game">
+    <div class="thumb"><img src="https://www.roblox.com/asset-thumbnail/image?assetId=735030788&width=768&height=432&format=png" alt="Royale High"></div>
+    <p>Royale High</p><small>Roleplay</small>
+   </div>
   </div>
  </section>
 </main>
